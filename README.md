@@ -1,8 +1,26 @@
 # EpiControl
 
-This code is related to the paper (preprint):
+This code is related to the paper (preprint -- in publication):
 
-Sandor Beregi, Sangeeta Bhatia, Anne Cori and Kris V. Parag, **EpiControl: a data-driven tool for optimising epidemic interventions and automating scenario planning to support real-time response**, MEDRXIV/2025/340271, [Link](https://www.medrxiv.org/content/10.1101/2025.11.17.25340271v1)
+Sandor Beregi, Sangeeta Bhatia, Anne Cori and Kris V. Parag, **EpiControl: a data-driven tool for optimising epidemic interventions and automating scenario planning to support real-time response**, MEDRXIV/2025/340271, [Link](https://www.medrxiv.org/content/10.1101/2025.11.17.25340271v2)
+
+### Relationship to the manuscript figures
+
+The EpiControl package contains the main modelling and control functions used in the manuscript. The following vignettes demonstrate the principal analysis and simulation workflows underlying Figures 2–5. They generate comparable simulation outputs but are not intended to recreate the exact numerical realisations displayed in the published figures.
+
+- **Figure 2 – COVID-19 ICU control:**  
+  [Threshold-based control](https://sandorberegi.github.io/EpiControl/articles/Report9_threshold_based.html) demonstrates the Report 9-style threshold controller used as the comparator in Figure 2, while [Optimal control of ICU cases](https://sandorberegi.github.io/EpiControl/articles/Report9_MPC.html) demonstrates the EpiControl model-predictive control approach used in the same figure.
+
+- **Figure 3 – Vaccination and variant emergence:**  
+  [COVID-19 vaccination and new variant](https://sandorberegi.github.io/EpiControl/articles/vaccine_variants_MPC.html) demonstrates the workflow used to investigate adaptive control during vaccination and the emergence of the Delta variant.
+
+- **Figure 4 – Control using different surveillance information:**  
+  [Epidemic control based on deaths](https://sandorberegi.github.io/EpiControl/articles/control_est_D.html) demonstrates the death-data-only control workflow forming part of the comparison in Figure 4. Figure 4 additionally compares control using infections, infection and death data, and reported case data.
+
+- **Figure 5 – Larger intervention spaces:**  
+  [COVID-19 control with a larger NPI space](https://sandorberegi.github.io/EpiControl/articles/multiple_NPIs.html) demonstrates the workflow underlying Figure 5, including control with larger intervention spaces and uncertainty in intervention effects.
+
+The exact numerical source data underlying the published figures are provided with the article in the Source Data file (made available upon publication).
 
 The related methodology is also used in:
 Sandor Beregi, Kris V. Parag, **Optimal algorithms for controlling infectious diseases in real time using noisy infection data**. 
