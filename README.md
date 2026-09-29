@@ -1,4 +1,5 @@
 # EpiControl
+[![DOI](https://zenodo.org/badge/835755516.svg)](https://doi.org/10.5281/zenodo.23041519)
 
 This code is related to the paper (preprint -- in publication):
 
