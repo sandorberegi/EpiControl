@@ -27,7 +27,7 @@ The related methodology is also used in:
 Sandor Beregi, Kris V. Parag, **Optimal algorithms for controlling infectious diseases in real time using noisy infection data**. 
 PLOS Computational Biology 21 (9), e1013426, [Link](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1013426)
 
-This code was initially adapted from the [Epicont.jl]([src/EpiCont.jl](https://github.com/sandorberegi/Epidemic-control-with-noisy-real-time-data)) Julia package.
+This code was initially adapted from the [Epicont.jl](https://github.com/sandorberegi/Epidemic-control-with-noisy-real-time-data) Julia package.
 
 Dependencies are the following:
 
