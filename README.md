@@ -1,7 +1,7 @@
 # EpiControl
 [![DOI](https://zenodo.org/badge/835755516.svg)](https://doi.org/10.5281/zenodo.23041519)
 
-**EpiControl** is an R package for simulating epidemic dynamics and modelling public health decision-making as a feedback control problem. Users specify a set of available interventions (the *action space*) and an *objective function* that defines the control target and any associated intervention costs. At regular intervals, EpiControl uses the latest surveillance data to project epidemic trajectories under alternative interventions and selects the intervention that maximises the expected value of the objective function over a predefined prediction horizon. This optimisation is repeated at each decision point with updated data and a shifting prediction horizon, an approach known as receding horizon control.
+**EpiControl** is an R package for simulating epidemic dynamics and modelling public health decision-making as a feedback control problem. Users specify a set of available interventions (the action space) and an objective function that defines the control target and any associated intervention costs. At regular intervals, EpiControl uses the latest surveillance data to project epidemic trajectories under alternative interventions and selects the intervention that maximises the expected value of the objective function over a predefined prediction horizon. This optimisation is repeated at each decision point with updated data and a shifting prediction horizon, an approach known as receding horizon control.
 
 ## Key features
 
