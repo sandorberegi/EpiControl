@@ -1,6 +1,23 @@
 # EpiControl
 [![DOI](https://zenodo.org/badge/835755516.svg)](https://doi.org/10.5281/zenodo.23041519)
 
+**EpiControl** is an R package for simulating epidemic dynamics and modelling public health decision-making as a feedback control problem. Users specify a set of available interventions (the *action space*) and an *objective function* that defines the control target and any associated intervention costs. At regular intervals, EpiControl uses the latest surveillance data to project epidemic trajectories under alternative interventions and selects the intervention that maximises the expected value of the objective function over a predefined prediction horizon. This optimisation is repeated at each decision point with updated data and a shifting prediction horizon, an approach known as receding horizon control.
+
+## Key features
+
+- **Stochastic epidemic simulation** – Simulate epidemic trajectories using renewal or compartmental models.
+- **Different epidemic models** - Allows using a renewal model or a customisable comparmental models
+- **Model predictive control (MPC)** – Optimise intervention decisions using feedback and a receding prediction horizon.
+- **Customisable action space** – Define available interventions, their costs, effectiveness and associated uncertainty.
+- **Flexible objective functions** – Specify control targets, penalties for exceeding thresholds and trade-offs between epidemiological outcomes and intervention costs.
+- **Automated scenario planning** – Generate and evaluate intervention scenarios using Monte Carlo simulations.
+- **Surveillance uncertainty** – Account for reporting delays, under-reporting in observed data.
+- **Reproduction number estimation** – Integrated with the `EpiEstim` package.
+- **Bayesian hyperparameter optimisation** – Tune control parameters such as the prediction horizon and discount factor.
+- **Parallel computation** – Run independent epidemic simulations in parallel.
+
+Examples of how to apply EpiControl to different epidemic control problems can be found in the [vignettes](https://sandorberegi.github.io/EpiControl/).
+
 This code is related to the paper (preprint -- in publication):
 
 Sandor Beregi, Sangeeta Bhatia, Anne Cori and Kris V. Parag, **EpiControl: a data-driven tool for optimising epidemic interventions and automating scenario planning to support real-time response**, MEDRXIV/2025/340271, [Link](https://www.medrxiv.org/content/10.1101/2025.11.17.25340271v2)
